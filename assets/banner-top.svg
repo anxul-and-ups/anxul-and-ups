@@ -1,0 +1,39 @@
+<svg width="900" height="230" viewBox="0 0 900 230" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070a0f"/>
+      <stop offset="52%" stop-color="#0d1520"/>
+      <stop offset="100%" stop-color="#080b10"/>
+    </linearGradient>
+    <radialGradient id="g1" cx="76%" cy="35%" r="48%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="g2" cx="20%" cy="62%" r="42%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse">
+      <path d="M 26 0 L 0 0 0 26" fill="none" stroke="#ffffff" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="900" height="230" rx="14" fill="url(#bg)"/>
+  <rect width="900" height="230" rx="14" fill="url(#grid)"/>
+  <rect width="900" height="230" rx="14" fill="url(#g1)"/>
+  <rect width="900" height="230" rx="14" fill="url(#g2)"/>
+
+  <g opacity="0.65">
+    <path d="M 0 185 Q 90 120 180 155 T 340 175 L 340 230 L 0 230 Z" fill="#05070b"/>
+    <path d="M 40 230 L 115 92 L 190 230 Z" fill="#0b111b" stroke="#1f2937" stroke-width="1"/>
+    <circle cx="115" cy="92" r="46" fill="none" stroke="#34d399" stroke-opacity="0.28" stroke-width="1.4" stroke-dasharray="5 5"/>
+    <circle cx="115" cy="92" r="30" fill="none" stroke="#38bdf8" stroke-opacity="0.42" stroke-width="1.3"/>
+    <circle cx="115" cy="92" r="4.5" fill="#34d399"/>
+  </g>
+
+  <text x="275" y="102" fill="#f0f6fc" font-family="'Fira Code', 'JetBrains Mono', 'Courier New', monospace" font-size="44" font-weight="800" letter-spacing="1.5">Dev Anshul Yadav</text>
+  <text x="278" y="140" fill="#34d399" font-family="'Fira Code', 'JetBrains Mono', monospace" font-size="16" font-weight="600" letter-spacing="0.6">Android &amp; AI Dev  ·  Kotlin  ·  Compose  ·  Python</text>
+  <text x="278" y="172" fill="#c9d1d9" font-family="'Fira Code', 'JetBrains Mono', monospace" font-size="15" font-weight="500">Uttar Pradesh, India  //  Building Note Studio</text>
+
+  <rect x="1" y="1" width="898" height="228" rx="13" fill="none" stroke="#30363d" stroke-width="1.5"/>
+</svg>
